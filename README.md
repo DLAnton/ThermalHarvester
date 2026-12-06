@@ -2,7 +2,7 @@
 
 <p align="center"><img src="docs/images/logo.png" width="160" alt="Thermal Harvester logo"></p>
 
-> ### *Sow once.*
+> ### *Plant once. Harvest forever.*
 > Harvesting, replanting, fertilizing and watering: the machine does it all while you build your base.
 
 **An unofficial addon for Thermal Expansion (Minecraft 1.12.2).** Not affiliated with or endorsed by Team CoFH.
