@@ -2,6 +2,9 @@
 
 <p align="center"><img src="docs/images/logo.png" width="160" alt="Thermal Harvester logo"></p>
 
+> ### *Sow once.*
+> Harvesting, replanting, fertilizing and watering: the machine does it all while you build your base.
+
 **An unofficial addon for Thermal Expansion (Minecraft 1.12.2).** Not affiliated with or endorsed by Team CoFH.
 
 [Русская версия](README.ru.md)
@@ -9,10 +12,13 @@
 The **Crop Harvester** is a Thermal Expansion–style machine that harvests ripe crops around it, replants them,
 speeds up their growth with fertilizer and keeps the farmland watered. IC2 crop sticks are supported.
 
-* Harvests crops from any mod in three layers around the machine, pumpkins and melons too
-* Five levels via TE upgrade kits, from 3×3 to 11×11
-* Fertilizer storage with blending, four augments, sleep mode with zero energy use when idle
-* IC2 crop sticks, Forestry fertilizers, JEI/HEI and Hwyla support
+![Crop Harvester in the middle of its field](docs/images/cover.jpg)
+
+* **Any crops, three layers.** Harvests crops from any mod in three layers around the machine, pumpkins and melons too.
+* **Grows with your base.** Five levels via TE upgrade kits, from 3×3 to 11×11.
+* **Fertilizer and augments.** Fertilizer storage with blending, four augments, sleep mode with zero energy use when idle.
+* **Plays well with others.** IC2 crop sticks, Forestry fertilizers, JEI/HEI and Hwyla support.
+* **Settings in the game.** Open them from the mod list; changes apply right away.
 
 ## Documentation
 
@@ -27,12 +33,12 @@ Everything about the machine, its settings and compatibility is in the **[Wiki](
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/thermal-harvester)
 * [GitHub Releases](https://github.com/DLAnton/ThermalHarvester/releases)
 
+## Requirements
+
 Requires Forge 1.12.2, CoFH Core, Thermal Foundation, Thermal Expansion and CodeChickenLib (on Cleanroom,
-CodeChicken Lib CRE works too). The full list is on the [Compatibility](https://github.com/DLAnton/ThermalHarvester/wiki/Compatibility) page.
+CodeChicken Lib CRE works too). Optional: IndustrialCraft 2, Forestry, JEI or HEI, Hwyla. The full list is on the [Compatibility](https://github.com/DLAnton/ThermalHarvester/wiki/Compatibility) page.
 
 ## Screenshots
-
-![Crop Harvester in the middle of its field](docs/images/cover.jpg)
 
 ![Harvesting in progress: lamps and window active, crops replanted behind the scan](docs/images/harvesting.jpg)
 

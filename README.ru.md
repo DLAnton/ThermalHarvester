@@ -1,6 +1,9 @@
 # Thermal Harvester
 
-<p align="center"><img src="docs/images/logo.png" width="160" alt="Thermal Harvester logo"></p>
+<p align="center"><img src="docs/images/logo.png" width="160" alt="Логотип Thermal Harvester"></p>
+
+> ### *Посеял — и забыл.*
+> Сбор, посадка, удобрение и полив: машина делает всё сама, пока вы строите базу.
 
 **Неофициальный аддон для Thermal Expansion (Minecraft 1.12.2).** Не связан с Team CoFH и не одобрен ею.
 
@@ -9,10 +12,13 @@
 **Сборщик урожая** — машина в стиле Thermal Expansion. Собирает созревший урожай вокруг себя, сразу пересаживает
 культуры, ускоряет их рост удобрением и поддерживает пашню влажной. Поддерживаются жёрдочки IC2.
 
-* Собирает культуры из любых модов в трёх слоях вокруг машины, тыквы и арбузы тоже
-* Пять уровней через наборы улучшения TE, зона от 3×3 до 11×11
-* Запас удобрения со смешиванием, четыре расширения, сон без расхода энергии, когда работы нет
-* Поддержка жёрдочек IC2, удобрений Forestry, JEI/HEI и Hwyla
+![Сборщик урожая посреди поля](docs/images/cover.jpg)
+
+* **Любые культуры, три слоя.** Собирает культуры из любых модов в трёх слоях вокруг машины, тыквы и арбузы тоже.
+* **Растёт вместе с базой.** Пять уровней через наборы улучшения TE, зона от 3×3 до 11×11.
+* **Удобрения и расширения.** Запас удобрения со смешиванием, четыре расширения, сон без расхода энергии, когда работы нет.
+* **Дружит с другими модами.** Жёрдочки IC2, удобрения Forestry, JEI/HEI и Hwyla.
+* **Настройки прямо в игре.** Они открываются из списка модов, изменения действуют сразу.
 
 ## Документация
 
@@ -27,12 +33,12 @@
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/thermal-harvester)
 * [Выпуски на GitHub](https://github.com/DLAnton/ThermalHarvester/releases)
 
+## Требования
+
 Нужны Forge 1.12.2, CoFH Core, Thermal Foundation, Thermal Expansion и CodeChickenLib (на Cleanroom подходит
-CodeChicken Lib CRE). Полный список — на странице [Совместимость](https://github.com/DLAnton/ThermalHarvester/wiki/Совместимость).
+CodeChicken Lib CRE). По желанию: IndustrialCraft 2, Forestry, JEI или HEI, Hwyla. Полный список — на странице [Совместимость](https://github.com/DLAnton/ThermalHarvester/wiki/Совместимость).
 
 ## Скриншоты
-
-![Crop Harvester in the middle of its field](docs/images/cover.jpg)
 
 ![Harvesting in progress: lamps and window active, crops replanted behind the scan](docs/images/harvesting.jpg)
 
